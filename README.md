@@ -4,6 +4,8 @@ Uma lista de tarefas (to-do list) construída com **HTML, CSS e JavaScript vanil
 
 📂 **Repositório:** https://github.com/nicoperes/paraFazer-js
 
+🔎 **DEMO:** https://nicoperes.github.io/paraFazer-js/
+
 <img src="https://github.com/nicoperes/paraFazer-js/blob/main/paraFazerjs.gif" >
 
 ## ✨ Funcionalidades
