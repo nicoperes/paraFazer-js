@@ -1,0 +1,172 @@
+.title{ font-size: 38px; }
+
+.todoForm, .todoAdd{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    width: 100%;
+}
+
+.todoForm textarea{
+    min-width: 100%;
+    max-width: 100%;
+    min-height: 60px;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+.show{
+    opacity: 1;
+    display: block;
+}
+
+.hide{
+    opacity: 0;
+    display: none;
+}
+
+.list-todo-container{
+    width: 100%;
+    height: 100%;
+}
+
+.list-todo-container.noTodos{ height: fit-content; }
+
+.todoList{
+    font-size: 1.36em;
+    height: 92%;
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+    overflow-y: auto;
+}
+
+.todoList > li{
+    cursor: grab;
+
+    height: 10rem;
+    padding: .8em;
+    flex: 0 0 auto;
+
+    display: flex;
+    flex-direction: column;
+
+    transition: .2s ease;
+}
+
+.todoList > li > label{
+    width: 100%;
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.todoList > li > label:hover{
+    border-left: 7px solid rgba(0, 0, 0, 0.26);
+    padding-left: 5px;
+}
+
+.todoList > li.checked{ 
+    background-color: rgba(0, 0, 0, 0.26); 
+}
+
+/* DRAG AND DROP */
+
+.todoList > li.dragging{
+    opacity: 0.4;
+}
+
+.todoList > li.drag-over-top{
+    border-top: 3px solid black;
+    transition: .2s ease;
+}
+
+.todoList > li.drag-over-bottom{
+    border-bottom: 3px solid black;
+    transition: .2s ease;
+}
+
+.todoList > li.checked > label:hover{
+    border: none;
+    padding: 0;
+}
+
+.todoList > li > label > strong, 
+.todoList > li > label > p{
+    margin: .2em 0; 
+}
+
+.todoList > li.checked > label > strong, 
+.todoList > li.checked > label > p{ 
+    color: white;
+    text-decoration: line-through; 
+}
+
+.todoList > li > label > strong{ text-transform: uppercase; }
+
+.todoList > li > label > p{
+    color: grey;
+    font-size: .8em;
+    max-height: 70px;
+    overflow-y: auto;
+    word-wrap: break-word;
+}
+
+.todoList > li > input[type="checkbox"]{ display: none; }
+
+.btn-task-container{
+    margin: 1em 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+    width: 100%;
+}
+
+.btn-modify-task, .btn-delete-task{
+    background-color: transparent;
+    font-size: .9em;
+    cursor: pointer;
+
+    width: 100%;
+    padding: 0;
+    border: 1px solid black;
+}
+
+.btn-delete-task{ border-radius: 10px 0 0 10px; }
+.btn-delete-task:hover{ background-color: var(--color-danger); }
+
+.btn-modify-task{ border-radius: 0 10px 10px 0; }
+.btn-modify-task:hover{ background-color: var(--color-warning); }
+
+.new-todo-container{
+    transition: opacity .3s ease, transform .3s ease; 
+}
+
+.new-todo-container.hide{ transform: translateY(0); }
+.new-todo-container.hide.animate-in{ transform: translateY(100%); }
+
+.new-todo-container.show{ transform: translateY(100%); }
+.new-todo-container.show.animate-in{ transform: translateY(0); }
+
+.btn-create-todo.big{
+    position: sticky;
+    bottom: 1%;
+    z-index: 999;
+}
+
+.big{
+    border: none;
+    max-width: 500px;
+    color: white;
+    background-color: var(--color-neutral);
+    font-weight: bolder;
+    font-size: 1.6em;
+    padding: .2em;
+    border-radius: 20px;
+    transition: .6s;
+}
+
+.big:hover{ background-color: rgba(0, 0, 0, 0.35); }

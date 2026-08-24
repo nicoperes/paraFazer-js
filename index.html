@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARA FAZER</title>
+    <link rel="stylesheet" href="./styles/app.css">
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="stylesheet" href="./styles/notifications.css">
+</head>
+<body>
+    <div class="alert" role="dialog" aria-modal="true" aria-label="Alerta">
+        <div class="alert-window">
+            <div class="alert-bar">
+                <button class="alert-btn-close" aria-label="Fechar">
+                    ✖
+                </button>
+            </div>
+            <div class="alert-content-container"></div>
+        </div>
+    </div>
+    <div class="toast-container"></div>
+    <header>
+        <div class="header-container">
+            <h1 class="title">
+                <a href="#">
+                    PARA FAZER 
+                </a>
+            </h1>
+        </div>
+    </header>
+    <main class="main-container">
+        <button class="btn-list-todo big hide">• • •</button>
+
+        <section class="list-todo-container show">
+            <ul class="todoList"></ul>
+        </section>
+        
+        <section class="new-todo-container hide"> 
+            <h2>Nova Tarefa</h2>
+            <form class="todoForm">
+                <label for="todoName">
+                    <input type="text" name="todoName" id="todoName" placeholder="Nome da tarefa">
+                </label>
+                <label for="todoDesc">
+                    <textarea name="todoDesc" id="todoDesc" placeholder="Descrição da tarefa"></textarea>
+                </label>
+                <button type="submit">Criar Tarefa</button>
+            </form>
+        </section>
+
+        <button class="btn-create-todo big hide">🞡</button>
+    </main>
+    <footer>
+        <a href="https://github.com/nicoperes" target="_blank">Nicolas Peres</a>
+        <p>&copy; 2026</p>
+    </footer>
+</body>
+<script src="./app.js"></script>
+</html>
